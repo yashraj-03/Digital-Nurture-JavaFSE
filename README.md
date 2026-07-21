@@ -114,16 +114,7 @@ Maven 3.6+
 MySQL 8.0+
 IDE (IntelliJ IDEA / Eclipse / VS Code)
 Running a Project
-Clone the repository and switch to the relevant branch:
 
-git clone https://github.com/AyuSharma176/Digital-Nurture-5.0-DeepSkilling-JAVA-FSE-HandsOnPractice-Ayush-Sharma.git
-cd Digital-Nurture-5.0-DeepSkilling-JAVA-FSE-HandsOnPractice-Ayush-Sharma
-git checkout Week1_Assignment   # or Week2_Assignment / Week3_Assignment
-Navigate to the project folder and build:
-
-cd "Engineering concepts/Algorithms_Data Structures/LibraryManagementSystem"
-mvn clean install
-Run the application:
 
 mvn spring-boot:run
 # or for plain Java projects:
