@@ -34,7 +34,7 @@ main
        
 📅 Weekly Breakdown
 Week 1 — Engineering Concepts ✅
-Branch: Week1_Assignment
+Branch: main
 
 Covers fundamental Java engineering concepts split into two categories:
 
